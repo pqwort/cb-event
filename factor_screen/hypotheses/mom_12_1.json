@@ -1,0 +1,10 @@
+{
+  "id": "mom_12_1",
+  "title": "12-1 個月價格動能（範例）",
+  "source_url": "https://doi.org/10.1111/j.1540-6261.1993.tb04702.x",
+  "factor": "momentum",
+  "direction": 1,
+  "params": {"lookback": 12, "skip": 1},
+  "claimed_t": null,
+  "notes": "範例檔，用來驗證流程；刪除或取代即可"
+}
